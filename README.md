@@ -9,10 +9,6 @@
     <b>Sistema de gestão de gamers, criação de times e manipulação de pontos. Criado como atividade do curso de javascript do programa TRILHAS2026</b>
 </p>
 
-<p align="center">
-     <a href="PROJECT__URL">📱 Visit this Project</a>
-</p>
-
 <h2 id="layout">🎨 Layout</h2>
 
 <p align="center">
