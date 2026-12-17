@@ -18,4 +18,3 @@
 <h3>Prerequisites</h3>
 
 - [NodeJS](https://github.com/)
-- [Git 2](https://github.com)
